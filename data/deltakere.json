@@ -1,5 +1,5 @@
 {
- "oppdatert": "2026-12-29T13:39:32.750Z",
+ "oppdatert": "2026-12-29T21:17:31.120Z",
  "kapasitet": 100,
  "antall": 100,
  "personer": 102,
@@ -137,11 +137,11 @@
   ]
  },
  "venteliste": {
-  "antall": 62,
+  "antall": 63,
   "distanse": {
    "70.3": 45,
    "70.3 lag": 3,
-   "Olympisk +": 14
+   "Olympisk +": 15
   }
  },
  "deltakere": [
