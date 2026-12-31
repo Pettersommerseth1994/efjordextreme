@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Startplass fra ventelisten — Efjord Extreme</title>
+<!-- Siden lenkes bare fra tilbudsmailen til ventelisten. Den skal ikke vises i søk. -->
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="icon" type="image/png" sizes="64x64" href="assets/img/bilde-f7740df3.webp">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/img/bilde-79e555f9.webp">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62.5..125,100..900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0B0B0B;
+  --card:#161619;
+  --panel:#1d1d21;
+  --line:#282830;
+  --text:#F6F5F3;
+  --body:#C9C9C9;
+  --slate:#93939b;
+  --slate-light:#74747c;
+  --accent:#F55303;
+  --accent-bright:#FF6A2E;
+  --grad:linear-gradient(45deg,#FD8B01 0%,#F55303 42%);
+  --font:'Archivo',system-ui,sans-serif;
+  --mono:'IBM Plex Mono',monospace;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:var(--font);color:var(--body);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{text-decoration:none;color:inherit}
+
+.topbar{border-bottom:1px solid var(--line);padding:22px 32px}
+.topbar .inner{max-width:1116px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.topbar a{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--slate);transition:color .2s}
+.topbar a:hover{color:var(--accent-bright)}
+.topbar .brand{color:var(--text);font-family:var(--font);font-stretch:125%;font-weight:800;text-transform:uppercase;letter-spacing:-.01em;font-size:15px}
+
+main{max-width:640px;margin:0 auto;padding:64px 24px 110px}
+.tag{font-family:var(--mono);font-size:12.5px;letter-spacing:.02em;color:var(--slate);margin-bottom:16px}
+h1{font-family:var(--font);font-stretch:125%;font-weight:800;text-transform:uppercase;font-size:clamp(30px,4.4vw,48px);line-height:1.02;letter-spacing:-.015em;color:var(--text);margin-bottom:18px}
+.lead{font-size:16.5px;margin-bottom:30px}
+.frist{display:flex;gap:12px;align-items:baseline;border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:34px;font-size:15px}
+.frist b{font-family:var(--mono);font-size:11.5px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-bright);flex:none}
+.frist span{color:var(--text)}
+
+.kort{border:1px solid var(--line);border-radius:20px;background:var(--card);padding:30px 28px}
+label{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--slate);display:block;margin-bottom:8px}
+select{width:100%;background:var(--panel);border:1px solid var(--line);border-radius:10px;color:var(--text);padding:14px 40px 14px 14px;font-family:var(--font);font-size:15.5px;cursor:pointer;-webkit-appearance:none;appearance:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%2393939b' stroke-width='1.6' fill='none'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center}
+select:focus{outline:none;border-color:var(--text)}
+.info{min-height:24px;margin:14px 0 24px;font-size:14.5px;color:var(--slate)}
+.info b{color:var(--text);font-weight:700}
+.knapp{display:block;width:100%;text-align:center;background:var(--grad);color:#0B0B0B;border:none;border-radius:4px;padding:17px 32px;font-family:var(--font);font-size:15px;font-weight:800;letter-spacing:.02em;cursor:pointer;transition:transform .25s,filter .25s}
+.knapp:hover{transform:translateY(-2px);filter:brightness(1.1)}
+.knapp[aria-disabled="true"]{background:var(--panel);color:var(--slate-light);border:1px solid var(--line);cursor:not-allowed;transform:none;filter:none}
+.note{font-family:var(--mono);font-size:12px;letter-spacing:.02em;color:var(--slate-light);margin-top:16px;text-align:center}
+
+.steg{list-style:none;margin-top:40px;display:flex;flex-direction:column;gap:12px}
+.steg li{display:flex;gap:14px;align-items:flex-start;font-size:15px}
+.steg b{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-family:var(--mono);font-size:12px;font-weight:600;color:#0B0B0B;background:var(--grad)}
+.kontakt{margin-top:40px;font-size:14.5px;color:var(--slate)}
+.kontakt a{color:var(--text);border-bottom:1px solid var(--line)}
+.kontakt a:hover{border-color:var(--text)}
+
+@media(max-width:640px){
+  .topbar{padding:18px 20px}
+  main{padding:44px 20px 80px}
+  .kort{padding:24px 20px}
+  .frist{flex-direction:column;gap:4px}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar"><div class="inner"><a class="brand" href="index.html">Efjord Extreme</a><a href="index.html">← Til nettsiden</a></div></div>
+
+<main>
+  <div class="tag">Efjord Extreme · 07.08.2027</div>
+  <h1>Du har fått plass</h1>
+  <p class="lead">En startplass er ledig, og du står først i køen. Velg distansen du står på venteliste for, så kommer du rett til påmeldingen.</p>
+
+  <!-- Endre fristen her hvis tilbudet sendes en annen dag. -->
+  <div class="frist"><b>Frist</b><span>Fredag 8. januar 2027 kl. 12.00</span></div>
+
+  <div class="kort">
+    <label for="distanse">Distanse</label>
+    <select id="distanse">
+      <option value="">Velg distanse</option>
+      <option value="halvdistanse-triatlon" data-pris="2 200 kr" data-tekst="1,9 km svømming, 91 km sykling og 20 km løping.">70.3 individuell</option>
+      <option value="halvdistanse-relay" data-pris="3 400 kr per lag" data-tekst="Tre på laget. Én svømmer, én sykler og én løper.">70.3 lag</option>
+      <option value="olympisk-distanse-triatlon" data-pris="1 800 kr" data-tekst="1,5 km svømming, 58 km sykling og 10 km løping.">Olympisk +</option>
+    </select>
+    <p class="info" id="info">Prisen vises når du har valgt distanse.</p>
+    <a class="knapp" id="knapp" href="#" aria-disabled="true">Gå til påmelding</a>
+    <p class="note">Du betaler i nettbutikken vår på shop.efjordextreme.no</p>
+  </div>
+
+  <ol class="steg">
+    <li><b>1</b><span>Velg distansen du står på venteliste for.</span></li>
+    <li><b>2</b><span>Fyll ut påmeldingen og betal innen fristen.</span></li>
+    <li><b>3</b><span>Du får kvittering på e-post, og navnet ditt kommer på deltakerlisten.</span></li>
+  </ol>
+
+  <p class="kontakt">Vil du ikke ha plassen? Svar på e-posten, så gir vi den videre til nestemann. Spørsmål kan du sende til <a href="mailto:kontakt@efjordextreme.no">kontakt@efjordextreme.no</a>.</p>
+</main>
+
+<script>
+/* Sender deltakeren videre til riktig produkt i Shopify. Produktene må ha lager (antall billetter) for at kjøpet skal gå. */
+(function(){
+  var SHOP = 'https://shop.efjordextreme.no/products/';
+  var valg = document.getElementById('distanse'), info = document.getElementById('info'), knapp = document.getElementById('knapp');
+  function oppdater(){
+    var o = valg.options[valg.selectedIndex];
+    if (!valg.value) {
+      info.textContent = 'Prisen vises når du har valgt distanse.';
+      knapp.href = '#'; knapp.setAttribute('aria-disabled', 'true');
+      return;
+    }
+    info.innerHTML = '<b>' + o.dataset.pris + '</b> · ' + o.dataset.tekst;
+    knapp.href = SHOP + valg.value; knapp.removeAttribute('aria-disabled');
+  }
+  valg.addEventListener('change', oppdater);
+  knapp.addEventListener('click', function(e){ if (!valg.value) { e.preventDefault(); valg.focus(); } });
+  oppdater();
+})();
+</script>
+</body>
+</html>
