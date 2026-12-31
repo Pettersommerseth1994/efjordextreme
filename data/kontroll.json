@@ -1,5 +1,5 @@
 {
- "oppdatert": "2026-12-31T07:59:39.349Z",
+ "oppdatert": "2026-12-31T16:29:48.176Z",
  "antall": 100,
  "utelatt": [
   {
@@ -361,6 +361,11 @@
    "ordre": "#1064",
    "grunn": "refundert",
    "produkt": "70.3 / Halvdistanse – Lag"
+  },
+  {
+   "ordre": "#1228",
+   "grunn": "fjernet fra ordren",
+   "produkt": "70.3 / Halvdistanse – Individuell"
   },
   {
    "nr": 176,
