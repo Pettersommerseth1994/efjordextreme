@@ -1,5 +1,5 @@
 {
- "oppdatert": "2027-01-01T12:55:37.036Z",
+ "oppdatert": "2027-01-01T20:54:39.092Z",
  "antall": 100,
  "utelatt": [
   {
@@ -376,6 +376,16 @@
    "nr": 229,
    "grunn": "over kapasitet",
    "produkt": "Olympisk +"
+  },
+  {
+   "nr": 230,
+   "grunn": "over kapasitet",
+   "produkt": "70.3"
+  },
+  {
+   "nr": 231,
+   "grunn": "over kapasitet",
+   "produkt": "70.3"
   }
  ],
  "inkluder_ikke_funnet": 1,
