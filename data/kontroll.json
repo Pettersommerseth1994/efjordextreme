@@ -1,5 +1,5 @@
 {
- "oppdatert": "2027-01-01T03:50:31.932Z",
+ "oppdatert": "2027-01-01T12:55:37.036Z",
  "antall": 100,
  "utelatt": [
   {
@@ -364,13 +364,18 @@
   },
   {
    "ordre": "#1228",
-   "grunn": "fjernet fra ordren",
+   "grunn": "refundert",
    "produkt": "70.3 / Halvdistanse – Individuell"
   },
   {
    "nr": 176,
    "grunn": "over kapasitet",
    "produkt": "70.3 lag"
+  },
+  {
+   "nr": 229,
+   "grunn": "over kapasitet",
+   "produkt": "Olympisk +"
   }
  ],
  "inkluder_ikke_funnet": 1,
